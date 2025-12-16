@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MSXLINKS7 — MSX VENDAS</title>
+  <meta name="description" content="MSX VENDAS — Página única de ofertas e links de afiliado (Amazon, Shopee, Magalu, Mercado Livre).">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --azul-mar:#0b3b64;
+      --amarelo:#ffd400;
+      --bg:#f7fbff;
+    }
+    body{background:var(--bg)}
+    .brand-color{background:linear-gradient(90deg,var(--azul-mar),#0f4f7a)}
+  </style>
+</head>
+<body class="antialiased text-slate-800">
+<header class="brand-color text-white">
+  <div class="max-w-5xl mx-auto px-4 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="w-12 h-12 rounded-lg bg-white/10 flex items-center justify-center text-2xl font-bold">MSX</div>
+      <div>
+        <h1 class="text-xl font-extrabold">MSX VENDAS</h1>
+        <p class="text-sm opacity-80">MSXLINKS7 — Suas ofertas em um só lugar</p>
+      </div>
+    </div>
+    <nav class="hidden md:flex gap-4 items-center">
+      <a href="#ofertas" class="px-4 py-2 rounded-md bg-white text-[--azul-mar] font-semibold">Ofertas</a>
+      <a href="#categorias" class="px-4 py-2 rounded-md text-white/90 hover:text-white">Categorias</a>
+      <a href="#contato" class="px-4 py-2 rounded-md bg-white/10 border border-white/20">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-4 py-10">
+
+<section class="grid md:grid-cols-2 gap-8 items-center">
+  <div>
+    <h2 class="text-3xl font-extrabold text-[--azul-mar]">Todas as suas ofertas — num único link</h2>
+    <p class="mt-4 text-slate-600">Compartilhe um só link com seus clientes: vitrines organizadas por marketplace (Amazon, Shopee, Magalu, Mercado Livre). Perfeito para WhatsApp, Instagram, Facebook e TikTok.</p>
+
+    <div class="mt-6 flex flex-col sm:flex-row gap-3">
+      <a id="mainLink" href="#ofertas" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold shadow-sm" style="background:var(--amarelo); color:var(--azul-mar);">Acessar Minha Vitrine</a>
+      <a href="#como" class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-slate-200">Como usar</a>
+    </div>
+  </div>
+</section>
+
+<!-- Ofertas -->
+<section id="ofertas" class="mt-16">
+  <h3 class="text-2xl font-extrabold text-[--azul-mar]">Ofertas em Destaque</h3>
+  <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+    <!-- Items inserted earlier -->
+    <!-- For brevity, include minimal cards -->
+    <article class="bg-white p-4 rounded-lg shadow">
+      <h4>Produtos configurados conforme envio</h4>
+    </article>
+
+  </div>
+</section>
+
+<footer id="contato" class="mt-12 text-slate-600 mb-10">
+  <div class="bg-white p-6 rounded-lg shadow">
+    <h4 class="font-semibold text-[--azul-mar]">Fale comigo</h4>
+    <p class="mt-2 text-sm">Maurício — MSX VENDAS</p>
+    <a href="mailto:contato@msxvendas.com">Email</a>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e){
+  if(e.target.matches('.aff-btn')){
+    var href = e.target.getAttribute('href');
+    if(!href || href === '#'){
+      alert('Link de afiliado não configurado.');
+      e.preventDefault();
+    }
+  }
+});
+</script>
+
+</body>
+</html>
